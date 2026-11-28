@@ -1,0 +1,17 @@
+{
+  "description": "Synthetic per-character observations for an approaching plate with a disputed province character.",
+  "observations": [
+    {"time":0,"number":"津C4M28J","width":30,"center":[160,200],"quality":0.72,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"鄂B7W36L"},
+    {"time":0.2,"number":"豫C4M28J","width":31,"center":[164,202],"quality":0.8,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"鄂B7W36L"},
+    {"time":0.4,"number":"豫C4M28J","width":33,"center":[168,204],"quality":0.74,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"鄂B7W36L"},
+    {"time":0.6,"number":"豫C4M28J","width":35,"center":[172,206],"quality":0.82,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"鄂B7W36L"},
+    {"time":0.8,"number":"豫C4M28J","width":36,"center":[176,208],"quality":0.72,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"鄂B7W36L"},
+    {"time":1,"number":"鄂C4M28J","width":37,"center":[180,210],"quality":0.8,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"豫B7W36L"},
+    {"time":1.2,"number":"鄂C4M28J","width":39,"center":[184,212],"quality":0.74,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"豫B7W36L"},
+    {"time":1.4,"number":"豫C4M28J","width":41,"center":[188,214],"quality":0.82,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"鄂B7W36L"},
+    {"time":1.6,"number":"豫C4M28J","width":43,"center":[192,216],"quality":0.72,"scores":[0.82,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.65,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"鄂B7W36L"},
+    {"time":1.8,"number":"鄂C4M28J","width":61,"center":[196,218],"quality":0.94,"scores":[0.98,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.92,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"豫B7W36L"},
+    {"time":2,"number":"鄂C4M28J","width":64,"center":[200,220],"quality":0.94,"scores":[0.98,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.92,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"豫B7W36L"},
+    {"time":2.2,"number":"鄂C4M28J","width":67,"center":[204,222],"quality":0.94,"scores":[0.98,0.96,0.97,0.94,0.95,0.98,0.96],"margins":[0.92,0.9,0.91,0.88,0.89,0.94,0.9],"alternatives":"豫B7W36L"}
+  ]
+}

@@ -1,0 +1,31 @@
+FrameTrace · Offline video license plate search
+Windows 11 x64
+
+Getting started
+Extract the entire ZIP to a local folder and open FrameTrace.exe. The Chinese-named launcher opens the same app. Use the language menu at the top of the window to choose English or 简体中文. The interface updates immediately and remembers the selection on this PC.
+
+Import a video, drag files onto the window, or import a folder and its subfolders. Select a video in the lower-left list to preview it. The records on the right and markers on the timeline belong to the selected file. Playback remains available during analysis.
+
+Video files and TeslaCam
+You can import MP4, MOV and other common containers, including MKV, AVI and WebM. When necessary, the app creates a compatible local MP4 preview. Allow room on disk for long recordings.
+
+For a Tesla USB drive, select TeslaCam, RecentClips, SavedClips, SentryClips or an individual event folder. The app uses filenames to identify camera views. Each segment has its own clock starting at 00:00. If a recording is encrypted, decrypt it in the vehicle before importing.
+
+Reviewing a plate
+Each confirmed plate has a colored outline, a matching header in the sidebar and a flag at its first confirmed sighting in the selected video. Click the flag to pause at that frame. Select a sighting or an individual verification time to review it. Use the search field to filter plate numbers in the current video.
+
+A question mark on the timeline indicates a likely plate with insufficient evidence for a number. Click it to pause at a representative frame. A dashed box shows where to look.
+
+Recognition runs on the CPU using models included in the package. It supports common mainland Chinese seven-character and eight-character new-energy plates. Both interface languages use the same recognition models, plate alphabet and local results. A number needs matching evidence from at least three distinct source frames and sufficient evidence for each character.
+
+The app checks orientation, including rotated or tilted images. Use the 90-degree rotation button to adjust the preview. Low light, rain and fog can trigger local enhancement. After a video finishes, select it and use the rain/fog review action to rescan. Distance, glare, blur, masking or occlusion can leave characters unreadable.
+
+The vehicle color field estimates body color from the area around the plate. Lighting and background can affect it. This release has no make or model classifier.
+
+Storage and shortcuts
+The app reads the original videos without modifying them. The library, preferences, analysis results and compatible previews are stored under %LOCALAPPDATA%\FrameTrace. Removing an item from the list keeps the original file. The app opens local media, including USB drives. Download cloud-only files to the PC before importing them.
+
+Ctrl+O imports videos. Space toggles playback. Left and right arrows move five seconds. When the video list has focus, Delete removes the selected entry.
+
+Included sample
+Import the MP4 in the 示例录像 folder to try the player. Its plates are synthetic. 沪A12345 appears twice, 粤BD12345 appears once, and a third plate is visible for a single frame to exercise the confirmation rule.

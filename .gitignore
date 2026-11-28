@@ -1,0 +1,17 @@
+/output/
+/*.zip
+/desktop/*.exe
+/desktop/native/*.exe
+__pycache__/
+*.py[cod]
+*.tmp
+Thumbs.db
+Desktop.ini
+/desktop/plate-model/*.onnx
+/desktop/media-tools/*.exe
+/desktop/media-tools/source/*.tar.xz
+/desktop/plate-runtime/*
+!/desktop/plate-runtime/artifacts.json
+!/desktop/plate-runtime/build_runtime.py
+!/desktop/plate-runtime/LICENSE.txt
+!/desktop/plate-runtime/NOTICE.md
